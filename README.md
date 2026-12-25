@@ -59,7 +59,7 @@ With Pro you pick one of five single pens or three two-colour sets, where the se
 
 Pro unlocks all 12 pictures, your own files, and all pens, papers and times. The key is permanent, works on two Macs and needs no account.
 
-**[Buy Pro – 45 kr](https://buy.polar.sh/polar_cl_kMbKVcbcsT2IdJM8bXIYZGFjEerLnBiA6wVM52VVthU)** – your key is sent by email right after purchase.
+**[Buy Pro – $4.49 / €4.49 / 45 kr](https://buy.polar.sh/polar_cl_kMbKVcbcsT2IdJM8bXIYZGFjEerLnBiA6wVM52VVthU)** – your key is sent by email right after purchase.
 
 1. Install the free version and open Options in System Settings > Screen Saver.
 2. Paste your key (it starts with `GRAPH-`). The Mac is activated right away.
